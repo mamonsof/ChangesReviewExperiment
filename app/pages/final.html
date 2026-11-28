@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Changes Review Experiment</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+        <main>
+            <!-- Part 1: the final questions (hidden after they are answered) -->
+            <div id="questions">
+                <h2>Almost done</h2>
+                <p class="instructions">Just two last questions about the layouts you used.</p>
+
+                <form id="final-form">
+                    <fieldset>
+                        <legend>Which layout made it easier for you to spot unintended changes?</legend>
+                        <label><input type="radio" name="pref_layout" value="unified" required> Layout U (single column)</label>
+                        <label><input type="radio" name="pref_layout" value="side-by-side"> Layout S (two columns)</label>
+                        <label><input type="radio" name="pref_layout" value="none"> No difference</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Any comments? (optional)</legend>
+                        <textarea name="comments" rows="4"></textarea>
+                    </fieldset>
+
+                    <button type="submit" class="continue">Finish</button>
+                </form>
+            </div>
+
+            <!-- Part 2: thank you + download (shown by final.js after "Finish") -->
+            <div id="done" hidden>
+                <h2>Thank you!</h2>
+                <p class="instructions">You have completed the study. Your anonymous identifier is <b id="pid"></b>.</p>
+                <p class="instructions">Please <b>download your results</b> and send the file by e-mail to:</p>
+                <div class="email-box">
+                    <a class="email" href="mailto:sofia.mamone@usi.ch?subject=Changes%20Review%20Experiment%20results">sofia.mamone@usi.ch</a>
+                    <button type="button" class="copy" id="copy-email">Copy</button>
+                </div>
+                <p class="instructions">Attach the downloaded file (it is in your <b>Downloads</b> folder and named with your identifier).
+                    Do not close this page before the download is finished.</p>
+                <button class="continue" id="download">Download results (CSV)</button>
+                <p class="note" id="saved" hidden>File downloaded. You can now close this page. Thank you for your help!</p>
+            </div>
+        </main>
+
+        <script src="../js/final.js"></script>
+    </body>
+</html>

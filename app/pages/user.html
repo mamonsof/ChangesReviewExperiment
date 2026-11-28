@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Changes Review Experiment</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+        <main>
+            <h2>A few questions about you</h2>
+            <p class="instructions">Please answer all questions. Your answers are anonymous.</p>
+
+            <form id="user-form">
+                <fieldset>
+                    <legend>Age</legend>
+                    <label><input type="radio" name="age" value="18-24" required> 18–24</label>
+                    <label><input type="radio" name="age" value="25-34"> 25–34</label>
+                    <label><input type="radio" name="age" value="35-49"> 35–49</label>
+                    <label><input type="radio" name="age" value="50+"> 50 or older</label>
+                    <label><input type="radio" name="age" value="na"> Prefer not to say</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label><input type="radio" name="gender" value="female" required> Female</label>
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                    <label><input type="radio" name="gender" value="na"> Prefer not to say</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Main occupation</legend>
+                    <label><input type="radio" name="occupation" value="student_cs" required> Student (computer science / IT)</label>
+                    <label><input type="radio" name="occupation" value="student_other"> Student (other field)</label>
+                    <label><input type="radio" name="occupation" value="developer"> Software developer / IT professional</label>
+                    <label><input type="radio" name="occupation" value="other"> Other</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>How many years of programming experience do you have?</legend>
+                    <label><input type="radio" name="prog_years" value="0" required> None</label>
+                    <label><input type="radio" name="prog_years" value="<1"> Less than 1</label>
+                    <label><input type="radio" name="prog_years" value="1-3"> 1–3</label>
+                    <label><input type="radio" name="prog_years" value="3-5"> 3–5</label>
+                    <label><input type="radio" name="prog_years" value=">5"> More than 5</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>How often do you look at "diffs" (e.g., on GitHub, or tracked changes in Word)?</legend>
+                    <label><input type="radio" name="diff_familiarity" value="never" required> Never</label>
+                    <label><input type="radio" name="diff_familiarity" value="rarely"> Rarely</label>
+                    <label><input type="radio" name="diff_familiarity" value="monthly"> About monthly</label>
+                    <label><input type="radio" name="diff_familiarity" value="weekly"> Weekly or more</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Can you comfortably read simple code, such as a short Python function with <code>if</code> statements?</legend>
+                    <label><input type="radio" name="reads_code" value="yes" required> Yes</label>
+                    <label><input type="radio" name="reads_code" value="no"> No</label>
+                </fieldset>
+
+                <button type="submit" class="continue">Continue</button>
+            </form>
+        </main>
+
+        <script src="../js/user.js"></script>
+    </body>
+</html>
