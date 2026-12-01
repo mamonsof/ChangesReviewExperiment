@@ -53,35 +53,35 @@ const SCENARIOS = [
     },
     {
         id: "S05", set: "A", modOk: false,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        request: "Allow bags up to 30 cm (instead of 25 cm) in the museum; keep everything else unchanged.",
+        code: { before: ["def can_enter(bag_cm, has_food, has_ticket):", "    if not has_ticket: return False", "    if bag_cm > 25: return False", "    if has_food: return False", "    return True"],
+                after:  ["def can_enter(bag_cm, has_food, has_ticket):", "    if not has_ticket: return False", "    if bag_cm > 30: return False", "    return True"] },
+        text: { before: ["Visitors must have a valid ticket.", "Bags larger than 25 cm are not allowed.", "Food is not allowed inside the museum.", "Everyone else may enter."],
+                after:  ["Visitors must have a valid ticket.", "Bags larger than 30 cm are not allowed.", "Everyone else may enter."] }
     },
     {
         id: "S06", set: "A", modOk: true,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        request: "Lower the price of extra mobile data from CHF 5 to CHF 4 per GB; keep everything else unchanged.",
+        code: { before: ["def monthly_bill(extra_gb, is_student):", "    if is_student: base = 20", "    else: base = 30", "    return base + extra_gb * 5"],
+                after:  ["def monthly_bill(extra_gb, is_student):", "    if is_student: base = 20", "    else: base = 30", "    return base + extra_gb * 4"] },
+        text: { before: ["Students pay CHF 20 per month.", "Everyone else pays CHF 30 per month.", "Each extra GB of data costs CHF 5."],
+                after:  ["Students pay CHF 20 per month.", "Everyone else pays CHF 30 per month.", "Each extra GB of data costs CHF 4."] }
     },
     {
         id: "S07", set: "A", modOk: true,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        request: "Users who are not staff may now borrow up to 8 books (instead of 5) and keep them for 30 days (instead of 21); keep everything else unchanged.",
+        code: { before: ["def max_books(role):", "    if role == \"staff\": return 10", "    return 5", "def loan_days(role):", "    if role == \"staff\": return 60", "    return 21"],
+                after:  ["def max_books(role):", "    if role == \"staff\": return 10", "    return 8", "def loan_days(role):", "    if role == \"staff\": return 60", "    return 30"] },
+        text: { before: ["Staff may borrow up to 10 books.", "All other users may borrow up to 5 books.", "Staff may keep books for 60 days.", "All other users may keep books for 21 days."],
+                after:  ["Staff may borrow up to 10 books.", "All other users may borrow up to 8 books.", "Staff may keep books for 60 days.", "All other users may keep books for 30 days."] }
     },
     {
         id: "S08", set: "A", modOk: false,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        request: "Move the hotel's standard check-out time from 10:00 to 11:00; keep everything else unchanged.",
+        code: { before: ["def checkout_fee(hour, is_member):", "    if hour <= 10: return 0", "    if is_member and hour <= 13: return 0", "    return 30"],
+                after:  ["def checkout_fee(hour, is_member):", "    if hour <= 11: return 0", "    if hour <= 13: return 0", "    return 30"] },
+        text: { before: ["Guests who check out by 10:00 pay nothing extra.", "Members may check out until 13:00 at no extra cost.", "Everyone else pays a late check-out fee of CHF 30."],
+                after:  ["Guests who check out by 11:00 pay nothing extra.", "All guests may check out until 13:00 at no extra cost.", "Everyone else pays a late check-out fee of CHF 30."] }
     },
     {
         id: "S09", set: "B", modOk: true,
@@ -116,35 +116,35 @@ const SCENARIOS = [
                 after:  ["Children under 10 must be accompanied by an adult.", "Everyone else may swim."] }
     },
     {
-        id: "S13", set: "A", modOk: false,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        id: "S13", set: "B", modOk: false,
+        request: "Make shipping free for orders of CHF 50 or more (instead of CHF 60); keep everything else unchanged.",
+        code: { before: ["def shipping_cost(total, express):", "    if total >= 60: return 0", "    if express: return 15", "    return 7"],
+                after:  ["def shipping_cost(total, express):", "    if total >= 50: return 0", "    if express: return 15", "    if total < 10: return 10", "    return 7"] },
+        text: { before: ["Orders of CHF 60 or more are shipped for free.", "Otherwise, express shipping costs CHF 15.", "Otherwise, standard shipping costs CHF 7."],
+                after:  ["Orders of CHF 50 or more are shipped for free.", "Otherwise, express shipping costs CHF 15.", "Otherwise, orders under CHF 10 cost CHF 10 to ship.", "Otherwise, standard shipping costs CHF 7."] }
     },
     {
-        id: "S14", set: "A", modOk: true,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        id: "S14", set: "B", modOk: true,
+        request: "Customers now become loyal customers after 8 purchases (instead of 10), and the loyalty discount becomes 7% (instead of 5%); keep everything else unchanged.",
+        code: { before: ["def discount_percent(purchases, is_senior):", "    if is_senior:", "        return 10", "    if purchases >= 10:", "        return 5", "    return 0"],
+                after:  ["def discount_percent(purchases, is_senior):", "    if is_senior:", "        return 10", "    if purchases >= 8:", "        return 7", "    return 0"] },
+        text: { before: ["Seniors get a 10% discount.", "Otherwise, a customer with at least 10 purchases is a loyal customer.", "Loyal customers get a 5% discount.", "All other customers get no discount."],
+                after:  ["Seniors get a 10% discount.", "Otherwise, a customer with at least 8 purchases is a loyal customer.", "Loyal customers get a 7% discount.", "All other customers get no discount."] }
     },
     {
-        id: "S15", set: "A", modOk: true,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        id: "S15", set: "B", modOk: true,
+        request: "Increase the parking rate from CHF 2 to CHF 3 per hour and the daily maximum from CHF 20 to CHF 24; keep everything else unchanged.",
+        code: { before: ["def parking_fee(hours, is_resident):", "    if is_resident: return 0", "    fee = hours * 2", "    return min(fee, 20)"],
+                after:  ["def parking_fee(hours, is_resident):", "    if is_resident: return 0", "    fee = hours * 3", "    return min(fee, 24)"] },
+        text: { before: ["Residents park for free.", "Everyone else pays CHF 2 per hour.", "The maximum is CHF 20 per day."],
+                after:  ["Residents park for free.", "Everyone else pays CHF 3 per hour.", "The maximum is CHF 24 per day."] }
     },
     {
-        id: "S16", set: "A", modOk: false,
-        request: "",
-        code: { before: [],
-                after:  [] },
-        text: { before: [],
-                after:  [] }
+        id: "S16", set: "B", modOk: false,
+        request: "Change the youth ski-pass age limit from under 16 to under 18; keep all prices unchanged.",
+        code: { before: ["def ski_pass(age, has_card):", "    if age < 6: return 0", "    if age < 16: return 35", "    if has_card: return 50", "    return 60"],
+                after:  ["def ski_pass(age, has_card):", "    if age < 6: return 0", "    if age < 18: return 35", "    if not has_card: return 50", "    return 60"] },
+        text: { before: ["Children under 6 ski for free.", "Young people under 16 pay CHF 35.", "Otherwise, skiers with a club card pay CHF 50.", "All other skiers pay CHF 60."],
+                after:  ["Children under 6 ski for free.", "Young people under 18 pay CHF 35.", "Otherwise, skiers without a club card pay CHF 50.", "All other skiers pay CHF 60."] }
     }
 ];
