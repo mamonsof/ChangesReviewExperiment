@@ -1,0 +1,17 @@
+participant,track,part,layout,task,modification,answer_correct,time_seconds,switched_tab,age,gender,occupation,programming_years,diff_experience,preferred_layout,comments
+P-YBYJEK,text,1,side-by-side,S16,incorrect,no,2.14,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,1,side-by-side,S14,correct,yes,1.80,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,1,side-by-side,S09,correct,yes,0.38,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,1,side-by-side,S11,correct,no,0.62,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,1,side-by-side,S15,correct,no,0.43,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,1,side-by-side,S12,incorrect,no,0.40,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,1,side-by-side,S10,incorrect,yes,0.42,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,1,side-by-side,S13,incorrect,no,2.03,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S04,incorrect,yes,0.47,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S01,incorrect,no,0.41,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S07,correct,no,0.78,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S02,correct,yes,0.51,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S06,correct,yes,0.40,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S08,incorrect,no,0.75,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S03,correct,yes,20.10,no,18-24,female,student_other,0,never,unified,very nice practice
+P-YBYJEK,text,2,unified,S05,incorrect,no,1.73,no,18-24,female,student_other,0,never,unified,very nice practice
