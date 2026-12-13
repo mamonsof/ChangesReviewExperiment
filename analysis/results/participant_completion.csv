@@ -1,4 +1,4 @@
-participant,track,total_tasks,unique_tasks,layout_count,first_layout_tasks,second_layout_tasks,complete
+participant,track,total_tasks,unique_tasks,layout_count,side_by_side_tasks,unified_tasks,complete
 p-2a6nw4,text,16,16,2,8,8,True
 p-2taqcw,code,16,16,2,8,8,True
 p-3v25rx,text,16,16,2,8,8,True

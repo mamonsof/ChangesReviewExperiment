@@ -11,9 +11,16 @@ The experiment has two tracks:
 
 ## Requirements
 - A web browser (Chrome, Safari or Firefox) on a laptop or desktop computer
-- Python 3 (for the analysis only)
 
-No installation or server is needed to run the experiment.
+To run data analysis:
+- Python 3 
+- pandas
+- numpy
+- matplotlib
+- scipy
+
+No installation or server is needed to run the experiment itself.
+The Python libraries are required to run the analysis.
 
 ## Project Structure
 - `app/`                 -    Web application for data collection
@@ -21,7 +28,9 @@ No installation or server is needed to run the experiment.
 - `app/js/`              -    Scenarios and application functionality
 - `app/style.css`        -    Layout and colours of all pages
 - `data/`                -    Raw data: one CSV file per participant
-- `analysis/`            -    Analysis script, statistics (CSV) and figures
+- `analysis/` - Python analysis script
+- `analysis/results/` - Generated statistics and participant analysis (CSV files)
+- `analysis/results/figures/` - Generated graph visualisations
 - `report/`              -    Final experiment report
 
 ## Execution
@@ -52,10 +61,63 @@ Each file has one row per task (practice tasks are not included) and the followi
 - `age`, `gender`, `occupation`, `programming_years`, `diff_experience`, `preferred_layout`, `comments` (the same on every row of a participant)
 
 ## Analysis
+The collected data from all the participants is analysed using Python and the script is located in `analysis/analyse.py`.
 
-TO BE COMPLETED
+### Requirements
+The analysis requires Python 3 and the libraries:
+- pandas
+- numpy
+- matplotlib
+- scipy
 
-This reads all files in data/ and writes the statistics (CSV) and figures into analysis/.
+Install these required libraries using command:
+
+```bash
+python3 -m pip install pandas numpy matplotlib scipy
+```
+### Running the analysis
+From the root directory of the project run command:
+
+```bash
+python3 analysis/analyse.py
+```
+and the script will automatically read all the CSV files of the participants from `data/`, saving the output in `analysis/results/`.
+
+### Procedure
+1. The script reads and combines all CSV files of the participants.
+2. The collected data is cleaned and validated, checking for invalid values, missing/invalid response time and duplicate task responses.
+3. Check participant completion and identifies incomplete sessions
+4. Calculate participant-level accuracy for each track and diff layout.
+5. Calculate the median response time for tasks that are answered correctly for each participant, track, and layout.
+6. Computes descriptive statistics: minimum, first quartile Q1, median, third quartile Q3, maximum, mean, and standard deviation.
+7. Compares layouts (unified and side-by-side) using paired Wilcoxon signed-rank tests
+8. Calculates 95% bootstrap confidence intervals for the mean paired differences
+9. Generates figures that show accuracy and response-time distributions
+10. Summarizes characteristics of participants, task distribution, counterbalancing, and tab switching.
+
+### Generated Files
+
+The script saves in `analysis/results/` these CSV files:
+
+| File | Description |
+|---|---|
+| `cleaned_data.csv` | Combined and cleaned participant responses |
+| `participant_completion.csv` | Participant completion information |
+| `participant_accuracy.csv` | Accuracy for each participant, track, and layout |
+| `participant_response_times.csv` | Median correct response time for each participant, track, and layout |
+| `summary_statistics.csv` | Descriptive statistics for accuracy and response time |
+| `statistical_tests.csv` | Wilcoxon test results and 95% bootstrap confidence intervals |
+| `participant_background.csv` | Participant demographic and experience information |
+| `participant_comments.csv` | Comments provided by participants |
+| `tab_switches.csv` | Tab-switching information |
+| `task_balance.csv` | Distribution of tasks and modification types |
+| `counterbalancing.csv` | Distribution of the first diff layout encountered by participants |
+
+The `analysis/results/figures/` directory contains the following:
+- `fig01_accuracy_by_layout.png`
+- `fig02_response_time_by_layout.png`
+- `fig03_accuracy_by_track.png`
+- `fig04_response_time_distribution.png`
 
 ## Measurement Procedure
 - Response time is measured using `performance.now()`.
@@ -67,3 +129,4 @@ This reads all files in data/ and writes the statistics (CSV) and figures into a
 - Layout, task set (A/B) and order are counterbalanced with a Latin square (4 groups).
 - Task order within each part is randomized.
 - Two practice tasks (one per layout) with feedback are done before the measured tasks; they are not exported.
+- Only correctly answered tasks are included for the response-time analysis. Accuracy is calculated separately, using all valid task responses.

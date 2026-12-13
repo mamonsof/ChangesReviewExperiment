@@ -91,12 +91,12 @@ completion = data.groupby("participant").agg(
     total_tasks=("task", "count"),
     unique_tasks=("task", "nunique"),
     layout_count=("layout", "nunique"),
-    first_layout_tasks=("layout",lambda x: (x == "side-by-side").sum()),
-    second_layout_tasks=("layout",lambda x: (x == "unified").sum())
+    side_by_side_tasks=("layout",lambda x: (x == "side-by-side").sum()),
+    unified_tasks=("layout",lambda x: (x == "unified").sum())
 )
 
 completion["complete"] = ((completion["total_tasks"] == EXPECTED_TASKS) & (completion["unique_tasks"] == EXPECTED_TASKS)
-    & (completion["layout_count"] == 2) & (completion["first_layout_tasks"] == EXPECTED_PER_LAYOUT) & (completion["second_layout_tasks"] == EXPECTED_PER_LAYOUT)
+    & (completion["layout_count"] == 2) & (completion["side_by_side_tasks"] == EXPECTED_PER_LAYOUT) & (completion["unified_tasks"] == EXPECTED_PER_LAYOUT)
 )
 
 print("\nPARTICIPANT COMPLETION:")
@@ -299,7 +299,7 @@ task_balance["percentage"] = (task_balance["count"] / task_balance.groupby(["tra
 task_balance.to_csv(RESULTS_DIR / "task_balance.csv", index=False)
 
 
-#find first layout of each participant
+#find first layout(side-by-side) of each participant
 first_layout = (analysis_data[analysis_data["part"] == 1].groupby("participant").agg(track=("track", "first"),first_layout=("layout", "first"),layouts_in_first_part=("layout", "nunique")).reset_index())
 
 if not (first_layout["layouts_in_first_part"] == 1).all():
