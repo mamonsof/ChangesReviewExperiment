@@ -1,417 +1,417 @@
 participant,track,part,layout,task,modification,answer_correct,time_seconds,switched_tab,age,gender,occupation,programming_years,diff_experience,preferred_layout,comments,correct_value,accuracy_percent
-p-ybyjek,text,1,side-by-side,s16,incorrect,no,2.14,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,1,side-by-side,s14,correct,yes,1.8,no,18-24,female,student_other,0.0,never,unified,very nice practice,1,100
-p-ybyjek,text,1,side-by-side,s09,correct,yes,0.38,no,18-24,female,student_other,0.0,never,unified,very nice practice,1,100
-p-ybyjek,text,1,side-by-side,s11,correct,no,0.62,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,1,side-by-side,s15,correct,no,0.43,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,1,side-by-side,s12,incorrect,no,0.4,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,1,side-by-side,s10,incorrect,yes,0.42,no,18-24,female,student_other,0.0,never,unified,very nice practice,1,100
-p-ybyjek,text,1,side-by-side,s13,incorrect,no,2.03,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,2,unified,s04,incorrect,yes,0.47,no,18-24,female,student_other,0.0,never,unified,very nice practice,1,100
-p-ybyjek,text,2,unified,s01,incorrect,no,0.41,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,2,unified,s07,correct,no,0.78,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,2,unified,s02,correct,yes,0.51,no,18-24,female,student_other,0.0,never,unified,very nice practice,1,100
-p-ybyjek,text,2,unified,s06,correct,yes,0.4,no,18-24,female,student_other,0.0,never,unified,very nice practice,1,100
-p-ybyjek,text,2,unified,s08,incorrect,no,0.75,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-ybyjek,text,2,unified,s03,correct,yes,20.1,no,18-24,female,student_other,0.0,never,unified,very nice practice,1,100
-p-ybyjek,text,2,unified,s05,incorrect,no,1.73,no,18-24,female,student_other,0.0,never,unified,very nice practice,0,0
-p-2a6nw4,text,1,side-by-side,s02,correct,yes,18.25,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,1,side-by-side,s01,incorrect,yes,23.05,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,1,side-by-side,s08,incorrect,no,16.76,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-2a6nw4,text,1,side-by-side,s03,correct,yes,26.29,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,1,side-by-side,s04,incorrect,yes,29.39,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,1,side-by-side,s05,incorrect,yes,28.32,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,1,side-by-side,s07,correct,yes,53.74,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,1,side-by-side,s06,correct,yes,8.78,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,2,unified,s15,correct,yes,24.05,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,2,unified,s12,incorrect,no,22.12,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-2a6nw4,text,2,unified,s10,incorrect,yes,19.2,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,2,unified,s14,correct,yes,18.56,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,2,unified,s09,correct,yes,8.07,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,2,unified,s13,incorrect,yes,36.92,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-2a6nw4,text,2,unified,s11,correct,no,24.34,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-2a6nw4,text,2,unified,s16,incorrect,no,15.48,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-4mgnu8,code,1,side-by-side,s10,incorrect,yes,8.3,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,1,side-by-side,s13,incorrect,yes,16.94,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,1,side-by-side,s12,incorrect,yes,10.89,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,1,side-by-side,s14,correct,yes,8.21,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,1,side-by-side,s09,correct,yes,7.33,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,1,side-by-side,s16,incorrect,yes,12.64,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,1,side-by-side,s15,correct,yes,13.78,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,1,side-by-side,s11,correct,yes,8.95,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s03,correct,yes,11.6,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s05,incorrect,yes,8.27,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s07,correct,yes,30.64,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s08,incorrect,yes,10.19,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s06,correct,yes,5.84,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s01,incorrect,yes,6.81,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s02,correct,yes,4.22,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-4mgnu8,code,2,unified,s04,incorrect,yes,9.59,no,35-49,male,other,,weekly,side-by-side,,1,100
-p-ndfdqj,text,1,side-by-side,s09,correct,no,15.94,yes,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-ndfdqj,text,1,side-by-side,s10,incorrect,no,4.5,no,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-ndfdqj,text,1,side-by-side,s15,correct,yes,1.0,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,1,side-by-side,s11,correct,no,0.67,no,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-ndfdqj,text,1,side-by-side,s16,incorrect,no,12.6,yes,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-ndfdqj,text,1,side-by-side,s12,incorrect,yes,9.94,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,1,side-by-side,s13,incorrect,no,2.44,no,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-ndfdqj,text,1,side-by-side,s14,correct,yes,1.84,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,2,unified,s06,correct,yes,3.49,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,2,unified,s02,correct,yes,5.09,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,2,unified,s03,correct,yes,0.7,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,2,unified,s05,incorrect,no,0.6,no,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-ndfdqj,text,2,unified,s04,incorrect,yes,0.68,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,2,unified,s07,correct,no,2.29,no,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-ndfdqj,text,2,unified,s08,incorrect,yes,1.1,no,35-49,female,other,0.0,weekly,side-by-side,,1,100
-p-ndfdqj,text,2,unified,s01,incorrect,no,1.22,no,35-49,female,other,0.0,weekly,side-by-side,,0,0
-p-jr2jz9,code,1,unified,s13,incorrect,yes,11.59,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,1,unified,s15,correct,yes,4.69,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,1,unified,s16,incorrect,yes,3.74,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,1,unified,s11,correct,yes,10.69,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,1,unified,s12,incorrect,yes,25.2,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,1,unified,s14,correct,yes,4.63,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,1,unified,s10,incorrect,yes,13.5,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,1,unified,s09,correct,yes,4.02,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s08,incorrect,yes,18.12,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s06,correct,yes,18.48,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s01,incorrect,yes,13.26,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s03,correct,yes,14.87,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s07,correct,yes,4.03,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s04,incorrect,yes,5.72,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s05,incorrect,yes,9.31,yes,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jr2jz9,code,2,side-by-side,s02,correct,yes,19.0,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-nfkkq9,text,1,unified,s14,correct,no,0.9,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,1,unified,s13,incorrect,no,0.5,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,1,unified,s16,incorrect,yes,0.45,no,18-24,male,student_other,0.0,never,side-by-side,,1,100
-p-nfkkq9,text,1,unified,s09,correct,yes,0.79,no,18-24,male,student_other,0.0,never,side-by-side,,1,100
-p-nfkkq9,text,1,unified,s12,incorrect,no,0.48,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,1,unified,s10,incorrect,no,0.49,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,1,unified,s15,correct,no,0.46,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,1,unified,s11,correct,yes,0.43,no,18-24,male,student_other,0.0,never,side-by-side,,1,100
-p-nfkkq9,text,2,side-by-side,s05,incorrect,no,0.6,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,2,side-by-side,s01,incorrect,yes,0.4,no,18-24,male,student_other,0.0,never,side-by-side,,1,100
-p-nfkkq9,text,2,side-by-side,s04,incorrect,no,0.86,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,2,side-by-side,s07,correct,no,0.46,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-nfkkq9,text,2,side-by-side,s06,correct,yes,0.43,no,18-24,male,student_other,0.0,never,side-by-side,,1,100
-p-nfkkq9,text,2,side-by-side,s08,incorrect,yes,0.45,no,18-24,male,student_other,0.0,never,side-by-side,,1,100
-p-nfkkq9,text,2,side-by-side,s02,correct,yes,0.43,no,18-24,male,student_other,0.0,never,side-by-side,,1,100
-p-nfkkq9,text,2,side-by-side,s03,correct,no,0.59,no,18-24,male,student_other,0.0,never,side-by-side,,0,0
-p-zy89td,text,1,unified,s06,correct,yes,29.15,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,1,unified,s07,correct,yes,55.08,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,1,unified,s04,incorrect,yes,6.4,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,1,unified,s03,correct,no,8.04,no,18-24,female,student_other,,rarely,side-by-side,,0,0
-p-zy89td,text,1,unified,s08,incorrect,no,4.5,no,18-24,female,student_other,,rarely,side-by-side,,0,0
-p-zy89td,text,1,unified,s02,correct,yes,0.43,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,1,unified,s01,incorrect,yes,6.05,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,1,unified,s05,incorrect,yes,0.65,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,2,side-by-side,s09,correct,yes,1.84,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,2,side-by-side,s16,incorrect,no,4.6,no,18-24,female,student_other,,rarely,side-by-side,,0,0
-p-zy89td,text,2,side-by-side,s14,correct,no,2.35,no,18-24,female,student_other,,rarely,side-by-side,,0,0
-p-zy89td,text,2,side-by-side,s12,incorrect,no,1.12,no,18-24,female,student_other,,rarely,side-by-side,,0,0
-p-zy89td,text,2,side-by-side,s13,incorrect,yes,3.4,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,2,side-by-side,s11,correct,yes,0.58,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-zy89td,text,2,side-by-side,s10,incorrect,no,0.79,no,18-24,female,student_other,,rarely,side-by-side,,0,0
-p-zy89td,text,2,side-by-side,s15,correct,yes,1.67,no,18-24,female,student_other,,rarely,side-by-side,,1,100
-p-q62lmn,text,1,unified,s07,correct,no,16.91,no,35-49,female,other,0.0,never,side-by-side,,0,0
-p-q62lmn,text,1,unified,s08,incorrect,yes,30.19,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,1,unified,s03,correct,no,40.07,yes,35-49,female,other,0.0,never,side-by-side,,0,0
-p-q62lmn,text,1,unified,s02,correct,no,8.14,no,35-49,female,other,0.0,never,side-by-side,,0,0
-p-q62lmn,text,1,unified,s06,correct,no,13.33,no,35-49,female,other,0.0,never,side-by-side,,0,0
-p-q62lmn,text,1,unified,s01,incorrect,yes,16.66,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,1,unified,s05,incorrect,yes,12.88,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,1,unified,s04,incorrect,yes,8.6,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,2,side-by-side,s09,correct,yes,7.89,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,2,side-by-side,s15,correct,yes,7.01,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,2,side-by-side,s13,incorrect,yes,11.81,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,2,side-by-side,s16,incorrect,no,15.4,no,35-49,female,other,0.0,never,side-by-side,,0,0
-p-q62lmn,text,2,side-by-side,s12,incorrect,yes,7.95,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,2,side-by-side,s10,incorrect,no,11.78,no,35-49,female,other,0.0,never,side-by-side,,0,0
-p-q62lmn,text,2,side-by-side,s11,correct,yes,8.58,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-q62lmn,text,2,side-by-side,s14,correct,yes,12.53,no,35-49,female,other,0.0,never,side-by-side,,1,100
-p-e82gv5,code,1,side-by-side,s15,correct,yes,65.27,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,1,side-by-side,s10,incorrect,yes,29.74,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,1,side-by-side,s14,correct,yes,32.97,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,1,side-by-side,s13,incorrect,yes,21.09,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,1,side-by-side,s12,incorrect,yes,38.2,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,1,side-by-side,s09,correct,yes,13.79,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,1,side-by-side,s16,incorrect,yes,58.21,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,1,side-by-side,s11,correct,yes,39.88,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s07,correct,yes,35.46,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s02,correct,yes,11.48,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s03,correct,yes,31.55,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s05,incorrect,yes,17.01,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s08,incorrect,yes,18.2,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s06,correct,yes,15.42,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s04,incorrect,yes,9.05,no,18-24,female,student_cs,,weekly,none,,1,100
-p-e82gv5,code,2,unified,s01,incorrect,yes,7.72,no,18-24,female,student_cs,,weekly,none,,1,100
-p-3v25rx,text,1,unified,s12,incorrect,no,158.2,no,18-24,female,student_cs,,never,side-by-side,,0,0
-p-3v25rx,text,1,unified,s15,correct,yes,46.68,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,1,unified,s14,correct,yes,46.7,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,1,unified,s13,incorrect,yes,19.26,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,1,unified,s16,incorrect,yes,34.58,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,1,unified,s11,correct,yes,17.91,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,1,unified,s09,correct,yes,8.55,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,1,unified,s10,incorrect,yes,9.0,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s08,incorrect,yes,11.94,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s06,correct,yes,10.46,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s04,incorrect,yes,10.57,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s03,correct,yes,18.38,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s01,incorrect,yes,17.12,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s02,correct,yes,6.19,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s07,correct,yes,22.99,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-3v25rx,text,2,side-by-side,s05,incorrect,yes,21.37,no,18-24,female,student_cs,,never,side-by-side,,1,100
-p-r8mush,code,1,side-by-side,s05,incorrect,no,46.48,no,18-24,female,student_cs,,weekly,none,,0,0
-p-r8mush,code,1,side-by-side,s06,correct,yes,10.18,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,1,side-by-side,s07,correct,yes,19.77,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,1,side-by-side,s08,incorrect,yes,29.13,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,1,side-by-side,s01,incorrect,yes,12.95,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,1,side-by-side,s02,correct,yes,7.21,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,1,side-by-side,s04,incorrect,yes,29.76,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,1,side-by-side,s03,correct,yes,15.4,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s16,incorrect,yes,14.36,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s13,incorrect,yes,179.68,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s09,correct,yes,6.51,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s10,incorrect,yes,6.87,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s12,incorrect,yes,11.9,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s14,correct,yes,12.11,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s11,correct,yes,7.01,no,18-24,female,student_cs,,weekly,none,,1,100
-p-r8mush,code,2,unified,s15,correct,yes,9.07,no,18-24,female,student_cs,,weekly,none,,1,100
-p-cts54z,text,1,side-by-side,s12,incorrect,yes,50.2,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,1,side-by-side,s15,correct,yes,29.33,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,1,side-by-side,s10,incorrect,yes,31.77,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,1,side-by-side,s16,incorrect,no,28.44,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,0,0
-p-cts54z,text,1,side-by-side,s09,correct,yes,23.31,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,1,side-by-side,s11,correct,yes,28.53,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,1,side-by-side,s13,incorrect,yes,50.28,yes,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,1,side-by-side,s14,correct,yes,53.53,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,2,unified,s08,incorrect,yes,48.15,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,2,unified,s07,correct,yes,85.28,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,2,unified,s01,incorrect,yes,43.8,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,2,unified,s04,incorrect,no,67.5,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,0,0
-p-cts54z,text,2,unified,s03,correct,yes,46.56,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,2,unified,s02,correct,yes,33.25,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-cts54z,text,2,unified,s05,incorrect,no,34.31,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,0,0
-p-cts54z,text,2,unified,s06,correct,yes,33.41,no,18-24,female,student_other,0.0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
-p-h4whp7,text,1,unified,s06,correct,no,9.65,no,35-49,male,other,0.0,never,side-by-side,,0,0
-p-h4whp7,text,1,unified,s03,correct,no,12.84,no,35-49,male,other,0.0,never,side-by-side,,0,0
-p-h4whp7,text,1,unified,s02,correct,no,6.52,no,35-49,male,other,0.0,never,side-by-side,,0,0
-p-h4whp7,text,1,unified,s05,incorrect,yes,8.89,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,1,unified,s07,correct,no,14.62,no,35-49,male,other,0.0,never,side-by-side,,0,0
-p-h4whp7,text,1,unified,s08,incorrect,yes,3.14,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,1,unified,s04,incorrect,yes,6.98,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,1,unified,s01,incorrect,no,9.53,no,35-49,male,other,0.0,never,side-by-side,,0,0
-p-h4whp7,text,2,side-by-side,s11,correct,yes,5.53,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,2,side-by-side,s16,incorrect,yes,14.68,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,2,side-by-side,s10,incorrect,no,6.6,no,35-49,male,other,0.0,never,side-by-side,,0,0
-p-h4whp7,text,2,side-by-side,s15,correct,yes,4.91,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,2,side-by-side,s14,correct,yes,8.19,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,2,side-by-side,s13,incorrect,yes,3.13,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,2,side-by-side,s09,correct,yes,3.81,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-h4whp7,text,2,side-by-side,s12,incorrect,yes,5.7,no,35-49,male,other,0.0,never,side-by-side,,1,100
-p-f5ujqy,text,1,side-by-side,s14,correct,yes,8.53,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,1,side-by-side,s16,incorrect,yes,2.23,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,1,side-by-side,s10,incorrect,yes,4.47,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,1,side-by-side,s09,correct,yes,1.81,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,1,side-by-side,s12,incorrect,yes,9.15,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,1,side-by-side,s13,incorrect,yes,3.37,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,1,side-by-side,s11,correct,yes,2.39,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,1,side-by-side,s15,correct,yes,5.76,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s03,correct,yes,2.11,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s08,incorrect,yes,2.3,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s06,correct,yes,1.95,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s05,incorrect,yes,2.09,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s04,incorrect,yes,1.86,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s01,incorrect,yes,4.56,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s02,correct,yes,3.76,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-f5ujqy,text,2,unified,s07,correct,yes,1.92,yes,18-24,male,student_other,0.0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
-p-ja5cu4,code,1,side-by-side,s15,correct,yes,15.32,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,1,side-by-side,s11,correct,yes,12.1,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,1,side-by-side,s12,incorrect,yes,37.22,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,1,side-by-side,s10,incorrect,yes,14.5,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,1,side-by-side,s13,incorrect,yes,19.49,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,1,side-by-side,s14,correct,yes,11.51,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,1,side-by-side,s09,correct,yes,11.63,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,1,side-by-side,s16,incorrect,yes,9.36,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s07,correct,yes,21.22,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s02,correct,yes,15.86,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s08,incorrect,yes,44.93,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s04,incorrect,yes,46.13,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s01,incorrect,yes,8.06,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s05,incorrect,yes,50.94,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s03,correct,yes,17.48,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ja5cu4,code,2,unified,s06,correct,yes,10.77,no,18-24,male,student_cs,,weekly,unified,,1,100
-p-ze45ch,text,1,side-by-side,s08,incorrect,no,0.5,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,1,side-by-side,s01,incorrect,yes,0.5,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-ze45ch,text,1,side-by-side,s07,correct,yes,0.5,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-ze45ch,text,1,side-by-side,s05,incorrect,yes,0.42,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-ze45ch,text,1,side-by-side,s06,correct,no,0.45,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,1,side-by-side,s04,incorrect,no,2.41,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,1,side-by-side,s02,correct,no,0.51,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,1,side-by-side,s03,correct,yes,0.47,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-ze45ch,text,2,unified,s15,correct,no,0.48,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,2,unified,s11,correct,yes,0.48,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-ze45ch,text,2,unified,s14,correct,no,0.47,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,2,unified,s13,incorrect,no,0.47,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,2,unified,s16,incorrect,yes,0.41,no,18-24,female,student_other,0.0,never,side-by-side,,1,100
-p-ze45ch,text,2,unified,s12,incorrect,no,0.4,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,2,unified,s09,correct,no,0.42,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-ze45ch,text,2,unified,s10,incorrect,no,0.47,no,18-24,female,student_other,0.0,never,side-by-side,,0,0
-p-v8p5pb,code,1,side-by-side,s08,incorrect,yes,5.83,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,1,side-by-side,s02,correct,yes,25.75,yes,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,1,side-by-side,s04,incorrect,yes,6.26,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,1,side-by-side,s05,incorrect,yes,5.84,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,1,side-by-side,s06,correct,yes,4.34,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,1,side-by-side,s01,incorrect,yes,7.84,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,1,side-by-side,s03,correct,yes,15.32,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,1,side-by-side,s07,correct,yes,36.5,yes,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s09,correct,yes,9.05,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s12,incorrect,yes,10.68,yes,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s16,incorrect,yes,15.9,yes,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s14,correct,yes,10.92,yes,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s13,incorrect,yes,9.38,yes,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s11,correct,yes,35.39,yes,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s10,incorrect,yes,3.46,no,18-24,male,student_cs,,monthly,none,,1,100
-p-v8p5pb,code,2,unified,s15,correct,yes,7.97,no,18-24,male,student_cs,,monthly,none,,1,100
-p-rzysga,code,1,side-by-side,s13,incorrect,yes,13.71,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,1,side-by-side,s12,incorrect,yes,15.35,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,1,side-by-side,s09,correct,yes,8.98,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,1,side-by-side,s14,correct,yes,15.33,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,1,side-by-side,s16,incorrect,yes,20.82,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,1,side-by-side,s15,correct,yes,28.6,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,1,side-by-side,s11,correct,yes,58.26,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,1,side-by-side,s10,incorrect,yes,11.96,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s01,incorrect,yes,12.77,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s03,correct,yes,47.66,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s07,correct,yes,15.03,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s06,correct,yes,13.68,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s02,correct,yes,8.33,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s05,incorrect,yes,12.54,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s08,incorrect,yes,21.99,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-rzysga,code,2,unified,s04,incorrect,yes,8.02,no,18-24,male,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s15,correct,yes,28.43,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s11,correct,yes,12.45,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s16,incorrect,yes,32.1,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s13,incorrect,yes,19.23,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s10,incorrect,yes,29.77,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s12,incorrect,yes,11.17,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s09,correct,yes,11.45,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,1,unified,s14,correct,yes,21.0,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s02,correct,yes,12.82,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s07,correct,yes,17.54,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s01,incorrect,yes,10.1,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s03,correct,yes,13.07,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s08,incorrect,yes,12.42,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s06,correct,yes,12.5,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s04,incorrect,yes,17.53,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-jxumud,code,2,side-by-side,s05,incorrect,yes,6.83,no,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-z8ccuz,code,1,side-by-side,s04,incorrect,yes,19.67,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,1,side-by-side,s08,incorrect,yes,41.42,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,1,side-by-side,s05,incorrect,yes,11.28,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,1,side-by-side,s07,correct,no,26.65,no,18-24,male,student_cs,,weekly,side-by-side,,0,0
-p-z8ccuz,code,1,side-by-side,s02,correct,yes,27.21,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,1,side-by-side,s01,incorrect,yes,14.49,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,1,side-by-side,s03,correct,yes,35.67,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,1,side-by-side,s06,correct,yes,19.21,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,2,unified,s11,correct,yes,5.56,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,2,unified,s09,correct,yes,16.79,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,2,unified,s12,incorrect,yes,17.57,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,2,unified,s16,incorrect,no,11.95,no,18-24,male,student_cs,,weekly,side-by-side,,0,0
-p-z8ccuz,code,2,unified,s14,correct,yes,48.72,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,2,unified,s15,correct,yes,7.21,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,2,unified,s13,incorrect,yes,24.47,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-z8ccuz,code,2,unified,s10,incorrect,yes,6.63,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s11,correct,yes,22.4,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s09,correct,yes,10.75,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s14,correct,yes,16.33,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s16,incorrect,yes,14.43,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s12,incorrect,yes,16.93,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s15,correct,yes,17.05,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s13,incorrect,yes,16.58,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,1,side-by-side,s10,incorrect,yes,7.84,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s01,incorrect,yes,7.49,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s03,correct,yes,26.73,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s06,correct,yes,11.82,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s08,incorrect,yes,6.89,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s04,incorrect,yes,7.58,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s02,correct,yes,10.76,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s05,incorrect,yes,6.26,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-649xlu,code,2,unified,s07,correct,yes,30.31,no,18-24,male,student_cs,,weekly,side-by-side,,1,100
-p-kxrqdd,code,1,side-by-side,s04,incorrect,yes,13.77,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,1,side-by-side,s05,incorrect,yes,12.73,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,1,side-by-side,s08,incorrect,yes,16.82,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,1,side-by-side,s03,correct,yes,29.18,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,1,side-by-side,s01,incorrect,yes,16.42,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,1,side-by-side,s06,correct,yes,19.82,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,1,side-by-side,s02,correct,yes,8.17,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,1,side-by-side,s07,correct,yes,26.2,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s12,incorrect,yes,16.61,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s11,correct,yes,17.73,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s14,correct,yes,13.72,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s15,correct,yes,24.78,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s13,incorrect,yes,22.63,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s16,incorrect,yes,11.89,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s10,incorrect,yes,17.06,no,25-34,male,student_cs,,monthly,none,,1,100
-p-kxrqdd,code,2,unified,s09,correct,yes,15.14,no,25-34,male,student_cs,,monthly,none,,1,100
-p-2taqcw,code,1,unified,s08,incorrect,yes,14.69,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,1,unified,s07,correct,yes,31.52,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,1,unified,s01,incorrect,yes,6.13,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,1,unified,s04,incorrect,yes,11.8,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,1,unified,s05,incorrect,no,11.42,no,18-24,male,student_cs,,monthly,unified,,0,0
-p-2taqcw,code,1,unified,s06,correct,yes,3.6,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,1,unified,s03,correct,yes,9.1,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,1,unified,s02,correct,yes,5.39,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,2,side-by-side,s16,incorrect,no,7.58,no,18-24,male,student_cs,,monthly,unified,,0,0
-p-2taqcw,code,2,side-by-side,s13,incorrect,yes,8.6,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,2,side-by-side,s12,incorrect,no,4.62,no,18-24,male,student_cs,,monthly,unified,,0,0
-p-2taqcw,code,2,side-by-side,s09,correct,yes,3.83,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,2,side-by-side,s14,correct,yes,8.7,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,2,side-by-side,s11,correct,yes,1.77,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,2,side-by-side,s15,correct,yes,4.33,no,18-24,male,student_cs,,monthly,unified,,1,100
-p-2taqcw,code,2,side-by-side,s10,incorrect,no,0.97,no,18-24,male,student_cs,,monthly,unified,,0,0
-p-7me9hj,code,1,unified,s12,incorrect,yes,7.54,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,1,unified,s11,correct,yes,7.21,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,1,unified,s09,correct,yes,5.38,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,1,unified,s13,incorrect,yes,6.24,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,1,unified,s10,incorrect,yes,5.6,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,1,unified,s16,incorrect,yes,5.3,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,1,unified,s15,correct,yes,5.25,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,1,unified,s14,correct,yes,7.67,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,2,side-by-side,s06,correct,yes,5.64,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,2,side-by-side,s02,correct,yes,7.15,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,2,side-by-side,s03,correct,yes,5.99,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,2,side-by-side,s07,correct,yes,8.52,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,2,side-by-side,s04,incorrect,yes,5.08,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,2,side-by-side,s01,incorrect,yes,5.7,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-7me9hj,code,2,side-by-side,s08,incorrect,no,4.72,yes,18-24,female,student_cs,,rarely,side-by-side,,0,0
-p-7me9hj,code,2,side-by-side,s05,incorrect,yes,6.73,yes,18-24,female,student_cs,,rarely,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s04,incorrect,yes,145.55,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s07,correct,yes,38.89,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s05,incorrect,yes,20.36,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s02,correct,yes,10.64,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s01,incorrect,yes,10.76,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s06,correct,yes,15.85,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s08,incorrect,yes,44.04,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,1,side-by-side,s03,correct,yes,36.68,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s10,incorrect,yes,25.11,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s13,incorrect,yes,59.95,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s15,correct,yes,28.65,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s14,correct,yes,29.22,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s12,incorrect,yes,54.05,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s11,correct,yes,16.31,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s16,incorrect,yes,36.14,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-fssdba,text,2,unified,s09,correct,yes,9.57,no,50+,female,other,0.0,never,side-by-side,,1,100
-p-sa9p6m,text,1,unified,s13,incorrect,no,2.57,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,1,unified,s14,correct,yes,0.73,no,18-24,male,student_other,,rarely,unified,,1,100
-p-sa9p6m,text,1,unified,s11,correct,no,0.48,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,1,unified,s16,incorrect,no,0.69,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,1,unified,s10,incorrect,no,0.47,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,1,unified,s12,incorrect,yes,0.85,no,18-24,male,student_other,,rarely,unified,,1,100
-p-sa9p6m,text,1,unified,s15,correct,yes,0.5,no,18-24,male,student_other,,rarely,unified,,1,100
-p-sa9p6m,text,1,unified,s09,correct,no,0.53,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,2,side-by-side,s03,correct,yes,16.62,no,18-24,male,student_other,,rarely,unified,,1,100
-p-sa9p6m,text,2,side-by-side,s04,incorrect,no,6.0,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,2,side-by-side,s06,correct,no,2.71,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,2,side-by-side,s08,incorrect,no,2.8,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,2,side-by-side,s07,correct,no,2.33,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,2,side-by-side,s01,incorrect,yes,1.25,no,18-24,male,student_other,,rarely,unified,,1,100
-p-sa9p6m,text,2,side-by-side,s02,correct,no,2.18,no,18-24,male,student_other,,rarely,unified,,0,0
-p-sa9p6m,text,2,side-by-side,s05,incorrect,no,2.56,no,18-24,male,student_other,,rarely,unified,,0,0
+p-ybyjek,text,1,side-by-side,s16,incorrect,no,2.14,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,1,side-by-side,s14,correct,yes,1.8,no,18-24,female,student_other,0,never,unified,very nice practice,1,100
+p-ybyjek,text,1,side-by-side,s09,correct,yes,0.38,no,18-24,female,student_other,0,never,unified,very nice practice,1,100
+p-ybyjek,text,1,side-by-side,s11,correct,no,0.62,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,1,side-by-side,s15,correct,no,0.43,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,1,side-by-side,s12,incorrect,no,0.4,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,1,side-by-side,s10,incorrect,yes,0.42,no,18-24,female,student_other,0,never,unified,very nice practice,1,100
+p-ybyjek,text,1,side-by-side,s13,incorrect,no,2.03,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,2,unified,s04,incorrect,yes,0.47,no,18-24,female,student_other,0,never,unified,very nice practice,1,100
+p-ybyjek,text,2,unified,s01,incorrect,no,0.41,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,2,unified,s07,correct,no,0.78,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,2,unified,s02,correct,yes,0.51,no,18-24,female,student_other,0,never,unified,very nice practice,1,100
+p-ybyjek,text,2,unified,s06,correct,yes,0.4,no,18-24,female,student_other,0,never,unified,very nice practice,1,100
+p-ybyjek,text,2,unified,s08,incorrect,no,0.75,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-ybyjek,text,2,unified,s03,correct,yes,20.1,no,18-24,female,student_other,0,never,unified,very nice practice,1,100
+p-ybyjek,text,2,unified,s05,incorrect,no,1.73,no,18-24,female,student_other,0,never,unified,very nice practice,0,0
+p-2a6nw4,text,1,side-by-side,s02,correct,yes,18.25,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,1,side-by-side,s01,incorrect,yes,23.05,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,1,side-by-side,s08,incorrect,no,16.76,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-2a6nw4,text,1,side-by-side,s03,correct,yes,26.29,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,1,side-by-side,s04,incorrect,yes,29.39,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,1,side-by-side,s05,incorrect,yes,28.32,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,1,side-by-side,s07,correct,yes,53.74,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,1,side-by-side,s06,correct,yes,8.78,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,2,unified,s15,correct,yes,24.05,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,2,unified,s12,incorrect,no,22.12,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-2a6nw4,text,2,unified,s10,incorrect,yes,19.2,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,2,unified,s14,correct,yes,18.56,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,2,unified,s09,correct,yes,8.07,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,2,unified,s13,incorrect,yes,36.92,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-2a6nw4,text,2,unified,s11,correct,no,24.34,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-2a6nw4,text,2,unified,s16,incorrect,no,15.48,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-4mgnu8,code,1,side-by-side,s10,incorrect,yes,8.3,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,1,side-by-side,s13,incorrect,yes,16.94,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,1,side-by-side,s12,incorrect,yes,10.89,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,1,side-by-side,s14,correct,yes,8.21,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,1,side-by-side,s09,correct,yes,7.33,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,1,side-by-side,s16,incorrect,yes,12.64,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,1,side-by-side,s15,correct,yes,13.78,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,1,side-by-side,s11,correct,yes,8.95,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s03,correct,yes,11.6,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s05,incorrect,yes,8.27,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s07,correct,yes,30.64,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s08,incorrect,yes,10.19,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s06,correct,yes,5.84,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s01,incorrect,yes,6.81,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s02,correct,yes,4.22,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-4mgnu8,code,2,unified,s04,incorrect,yes,9.59,no,35-49,male,other,>5,weekly,side-by-side,,1,100
+p-ndfdqj,text,1,side-by-side,s09,correct,no,15.94,yes,35-49,female,other,0,weekly,side-by-side,,0,0
+p-ndfdqj,text,1,side-by-side,s10,incorrect,no,4.5,no,35-49,female,other,0,weekly,side-by-side,,0,0
+p-ndfdqj,text,1,side-by-side,s15,correct,yes,1.0,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,1,side-by-side,s11,correct,no,0.67,no,35-49,female,other,0,weekly,side-by-side,,0,0
+p-ndfdqj,text,1,side-by-side,s16,incorrect,no,12.6,yes,35-49,female,other,0,weekly,side-by-side,,0,0
+p-ndfdqj,text,1,side-by-side,s12,incorrect,yes,9.94,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,1,side-by-side,s13,incorrect,no,2.44,no,35-49,female,other,0,weekly,side-by-side,,0,0
+p-ndfdqj,text,1,side-by-side,s14,correct,yes,1.84,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,2,unified,s06,correct,yes,3.49,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,2,unified,s02,correct,yes,5.09,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,2,unified,s03,correct,yes,0.7,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,2,unified,s05,incorrect,no,0.6,no,35-49,female,other,0,weekly,side-by-side,,0,0
+p-ndfdqj,text,2,unified,s04,incorrect,yes,0.68,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,2,unified,s07,correct,no,2.29,no,35-49,female,other,0,weekly,side-by-side,,0,0
+p-ndfdqj,text,2,unified,s08,incorrect,yes,1.1,no,35-49,female,other,0,weekly,side-by-side,,1,100
+p-ndfdqj,text,2,unified,s01,incorrect,no,1.22,no,35-49,female,other,0,weekly,side-by-side,,0,0
+p-jr2jz9,code,1,unified,s13,incorrect,yes,11.59,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,1,unified,s15,correct,yes,4.69,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,1,unified,s16,incorrect,yes,3.74,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,1,unified,s11,correct,yes,10.69,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,1,unified,s12,incorrect,yes,25.2,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,1,unified,s14,correct,yes,4.63,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,1,unified,s10,incorrect,yes,13.5,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,1,unified,s09,correct,yes,4.02,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s08,incorrect,yes,18.12,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s06,correct,yes,18.48,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s01,incorrect,yes,13.26,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s03,correct,yes,14.87,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s07,correct,yes,4.03,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s04,incorrect,yes,5.72,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s05,incorrect,yes,9.31,yes,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-jr2jz9,code,2,side-by-side,s02,correct,yes,19.0,no,18-24,male,student_cs,1-3,rarely,side-by-side,,1,100
+p-nfkkq9,text,1,unified,s14,correct,no,0.9,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,1,unified,s13,incorrect,no,0.5,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,1,unified,s16,incorrect,yes,0.45,no,18-24,male,student_other,0,never,side-by-side,,1,100
+p-nfkkq9,text,1,unified,s09,correct,yes,0.79,no,18-24,male,student_other,0,never,side-by-side,,1,100
+p-nfkkq9,text,1,unified,s12,incorrect,no,0.48,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,1,unified,s10,incorrect,no,0.49,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,1,unified,s15,correct,no,0.46,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,1,unified,s11,correct,yes,0.43,no,18-24,male,student_other,0,never,side-by-side,,1,100
+p-nfkkq9,text,2,side-by-side,s05,incorrect,no,0.6,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,2,side-by-side,s01,incorrect,yes,0.4,no,18-24,male,student_other,0,never,side-by-side,,1,100
+p-nfkkq9,text,2,side-by-side,s04,incorrect,no,0.86,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,2,side-by-side,s07,correct,no,0.46,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-nfkkq9,text,2,side-by-side,s06,correct,yes,0.43,no,18-24,male,student_other,0,never,side-by-side,,1,100
+p-nfkkq9,text,2,side-by-side,s08,incorrect,yes,0.45,no,18-24,male,student_other,0,never,side-by-side,,1,100
+p-nfkkq9,text,2,side-by-side,s02,correct,yes,0.43,no,18-24,male,student_other,0,never,side-by-side,,1,100
+p-nfkkq9,text,2,side-by-side,s03,correct,no,0.59,no,18-24,male,student_other,0,never,side-by-side,,0,0
+p-zy89td,text,1,unified,s06,correct,yes,29.15,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,1,unified,s07,correct,yes,55.08,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,1,unified,s04,incorrect,yes,6.4,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,1,unified,s03,correct,no,8.04,no,18-24,female,student_other,<1,rarely,side-by-side,,0,0
+p-zy89td,text,1,unified,s08,incorrect,no,4.5,no,18-24,female,student_other,<1,rarely,side-by-side,,0,0
+p-zy89td,text,1,unified,s02,correct,yes,0.43,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,1,unified,s01,incorrect,yes,6.05,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,1,unified,s05,incorrect,yes,0.65,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,2,side-by-side,s09,correct,yes,1.84,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,2,side-by-side,s16,incorrect,no,4.6,no,18-24,female,student_other,<1,rarely,side-by-side,,0,0
+p-zy89td,text,2,side-by-side,s14,correct,no,2.35,no,18-24,female,student_other,<1,rarely,side-by-side,,0,0
+p-zy89td,text,2,side-by-side,s12,incorrect,no,1.12,no,18-24,female,student_other,<1,rarely,side-by-side,,0,0
+p-zy89td,text,2,side-by-side,s13,incorrect,yes,3.4,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,2,side-by-side,s11,correct,yes,0.58,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-zy89td,text,2,side-by-side,s10,incorrect,no,0.79,no,18-24,female,student_other,<1,rarely,side-by-side,,0,0
+p-zy89td,text,2,side-by-side,s15,correct,yes,1.67,no,18-24,female,student_other,<1,rarely,side-by-side,,1,100
+p-q62lmn,text,1,unified,s07,correct,no,16.91,no,35-49,female,other,0,never,side-by-side,,0,0
+p-q62lmn,text,1,unified,s08,incorrect,yes,30.19,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,1,unified,s03,correct,no,40.07,yes,35-49,female,other,0,never,side-by-side,,0,0
+p-q62lmn,text,1,unified,s02,correct,no,8.14,no,35-49,female,other,0,never,side-by-side,,0,0
+p-q62lmn,text,1,unified,s06,correct,no,13.33,no,35-49,female,other,0,never,side-by-side,,0,0
+p-q62lmn,text,1,unified,s01,incorrect,yes,16.66,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,1,unified,s05,incorrect,yes,12.88,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,1,unified,s04,incorrect,yes,8.6,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,2,side-by-side,s09,correct,yes,7.89,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,2,side-by-side,s15,correct,yes,7.01,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,2,side-by-side,s13,incorrect,yes,11.81,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,2,side-by-side,s16,incorrect,no,15.4,no,35-49,female,other,0,never,side-by-side,,0,0
+p-q62lmn,text,2,side-by-side,s12,incorrect,yes,7.95,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,2,side-by-side,s10,incorrect,no,11.78,no,35-49,female,other,0,never,side-by-side,,0,0
+p-q62lmn,text,2,side-by-side,s11,correct,yes,8.58,no,35-49,female,other,0,never,side-by-side,,1,100
+p-q62lmn,text,2,side-by-side,s14,correct,yes,12.53,no,35-49,female,other,0,never,side-by-side,,1,100
+p-e82gv5,code,1,side-by-side,s15,correct,yes,65.27,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,1,side-by-side,s10,incorrect,yes,29.74,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,1,side-by-side,s14,correct,yes,32.97,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,1,side-by-side,s13,incorrect,yes,21.09,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,1,side-by-side,s12,incorrect,yes,38.2,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,1,side-by-side,s09,correct,yes,13.79,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,1,side-by-side,s16,incorrect,yes,58.21,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,1,side-by-side,s11,correct,yes,39.88,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s07,correct,yes,35.46,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s02,correct,yes,11.48,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s03,correct,yes,31.55,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s05,incorrect,yes,17.01,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s08,incorrect,yes,18.2,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s06,correct,yes,15.42,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s04,incorrect,yes,9.05,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-e82gv5,code,2,unified,s01,incorrect,yes,7.72,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-3v25rx,text,1,unified,s12,incorrect,no,158.2,no,18-24,female,student_cs,1-3,never,side-by-side,,0,0
+p-3v25rx,text,1,unified,s15,correct,yes,46.68,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,1,unified,s14,correct,yes,46.7,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,1,unified,s13,incorrect,yes,19.26,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,1,unified,s16,incorrect,yes,34.58,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,1,unified,s11,correct,yes,17.91,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,1,unified,s09,correct,yes,8.55,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,1,unified,s10,incorrect,yes,9.0,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s08,incorrect,yes,11.94,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s06,correct,yes,10.46,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s04,incorrect,yes,10.57,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s03,correct,yes,18.38,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s01,incorrect,yes,17.12,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s02,correct,yes,6.19,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s07,correct,yes,22.99,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-3v25rx,text,2,side-by-side,s05,incorrect,yes,21.37,no,18-24,female,student_cs,1-3,never,side-by-side,,1,100
+p-r8mush,code,1,side-by-side,s05,incorrect,no,46.48,no,18-24,female,student_cs,3-5,weekly,none,,0,0
+p-r8mush,code,1,side-by-side,s06,correct,yes,10.18,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,1,side-by-side,s07,correct,yes,19.77,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,1,side-by-side,s08,incorrect,yes,29.13,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,1,side-by-side,s01,incorrect,yes,12.95,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,1,side-by-side,s02,correct,yes,7.21,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,1,side-by-side,s04,incorrect,yes,29.76,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,1,side-by-side,s03,correct,yes,15.4,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s16,incorrect,yes,14.36,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s13,incorrect,yes,179.68,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s09,correct,yes,6.51,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s10,incorrect,yes,6.87,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s12,incorrect,yes,11.9,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s14,correct,yes,12.11,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s11,correct,yes,7.01,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-r8mush,code,2,unified,s15,correct,yes,9.07,no,18-24,female,student_cs,3-5,weekly,none,,1,100
+p-cts54z,text,1,side-by-side,s12,incorrect,yes,50.2,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,1,side-by-side,s15,correct,yes,29.33,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,1,side-by-side,s10,incorrect,yes,31.77,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,1,side-by-side,s16,incorrect,no,28.44,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,0,0
+p-cts54z,text,1,side-by-side,s09,correct,yes,23.31,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,1,side-by-side,s11,correct,yes,28.53,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,1,side-by-side,s13,incorrect,yes,50.28,yes,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,1,side-by-side,s14,correct,yes,53.53,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,2,unified,s08,incorrect,yes,48.15,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,2,unified,s07,correct,yes,85.28,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,2,unified,s01,incorrect,yes,43.8,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,2,unified,s04,incorrect,no,67.5,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,0,0
+p-cts54z,text,2,unified,s03,correct,yes,46.56,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,2,unified,s02,correct,yes,33.25,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-cts54z,text,2,unified,s05,incorrect,no,34.31,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,0,0
+p-cts54z,text,2,unified,s06,correct,yes,33.41,no,18-24,female,student_other,0,never,none,The instructions were clear and easy to follow. The layouts were both well presented making it easy to identify differences without feeling overwhelmed or fatigued.,1,100
+p-h4whp7,text,1,unified,s06,correct,no,9.65,no,35-49,male,other,0,never,side-by-side,,0,0
+p-h4whp7,text,1,unified,s03,correct,no,12.84,no,35-49,male,other,0,never,side-by-side,,0,0
+p-h4whp7,text,1,unified,s02,correct,no,6.52,no,35-49,male,other,0,never,side-by-side,,0,0
+p-h4whp7,text,1,unified,s05,incorrect,yes,8.89,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,1,unified,s07,correct,no,14.62,no,35-49,male,other,0,never,side-by-side,,0,0
+p-h4whp7,text,1,unified,s08,incorrect,yes,3.14,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,1,unified,s04,incorrect,yes,6.98,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,1,unified,s01,incorrect,no,9.53,no,35-49,male,other,0,never,side-by-side,,0,0
+p-h4whp7,text,2,side-by-side,s11,correct,yes,5.53,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,2,side-by-side,s16,incorrect,yes,14.68,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,2,side-by-side,s10,incorrect,no,6.6,no,35-49,male,other,0,never,side-by-side,,0,0
+p-h4whp7,text,2,side-by-side,s15,correct,yes,4.91,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,2,side-by-side,s14,correct,yes,8.19,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,2,side-by-side,s13,incorrect,yes,3.13,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,2,side-by-side,s09,correct,yes,3.81,no,35-49,male,other,0,never,side-by-side,,1,100
+p-h4whp7,text,2,side-by-side,s12,incorrect,yes,5.7,no,35-49,male,other,0,never,side-by-side,,1,100
+p-f5ujqy,text,1,side-by-side,s14,correct,yes,8.53,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,1,side-by-side,s16,incorrect,yes,2.23,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,1,side-by-side,s10,incorrect,yes,4.47,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,1,side-by-side,s09,correct,yes,1.81,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,1,side-by-side,s12,incorrect,yes,9.15,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,1,side-by-side,s13,incorrect,yes,3.37,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,1,side-by-side,s11,correct,yes,2.39,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,1,side-by-side,s15,correct,yes,5.76,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s03,correct,yes,2.11,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s08,incorrect,yes,2.3,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s06,correct,yes,1.95,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s05,incorrect,yes,2.09,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s04,incorrect,yes,1.86,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s01,incorrect,yes,4.56,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s02,correct,yes,3.76,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-f5ujqy,text,2,unified,s07,correct,yes,1.92,yes,18-24,male,student_other,0,never,side-by-side,Seeing the old and new versions side-by-side made it much easier to compare lines and spot mistakes without losing my place,1,100
+p-ja5cu4,code,1,side-by-side,s15,correct,yes,15.32,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,1,side-by-side,s11,correct,yes,12.1,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,1,side-by-side,s12,incorrect,yes,37.22,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,1,side-by-side,s10,incorrect,yes,14.5,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,1,side-by-side,s13,incorrect,yes,19.49,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,1,side-by-side,s14,correct,yes,11.51,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,1,side-by-side,s09,correct,yes,11.63,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,1,side-by-side,s16,incorrect,yes,9.36,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s07,correct,yes,21.22,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s02,correct,yes,15.86,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s08,incorrect,yes,44.93,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s04,incorrect,yes,46.13,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s01,incorrect,yes,8.06,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s05,incorrect,yes,50.94,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s03,correct,yes,17.48,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ja5cu4,code,2,unified,s06,correct,yes,10.77,no,18-24,male,student_cs,3-5,weekly,unified,,1,100
+p-ze45ch,text,1,side-by-side,s08,incorrect,no,0.5,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,1,side-by-side,s01,incorrect,yes,0.5,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-ze45ch,text,1,side-by-side,s07,correct,yes,0.5,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-ze45ch,text,1,side-by-side,s05,incorrect,yes,0.42,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-ze45ch,text,1,side-by-side,s06,correct,no,0.45,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,1,side-by-side,s04,incorrect,no,2.41,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,1,side-by-side,s02,correct,no,0.51,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,1,side-by-side,s03,correct,yes,0.47,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-ze45ch,text,2,unified,s15,correct,no,0.48,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,2,unified,s11,correct,yes,0.48,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-ze45ch,text,2,unified,s14,correct,no,0.47,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,2,unified,s13,incorrect,no,0.47,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,2,unified,s16,incorrect,yes,0.41,no,18-24,female,student_other,0,never,side-by-side,,1,100
+p-ze45ch,text,2,unified,s12,incorrect,no,0.4,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,2,unified,s09,correct,no,0.42,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-ze45ch,text,2,unified,s10,incorrect,no,0.47,no,18-24,female,student_other,0,never,side-by-side,,0,0
+p-v8p5pb,code,1,side-by-side,s08,incorrect,yes,5.83,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,1,side-by-side,s02,correct,yes,25.75,yes,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,1,side-by-side,s04,incorrect,yes,6.26,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,1,side-by-side,s05,incorrect,yes,5.84,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,1,side-by-side,s06,correct,yes,4.34,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,1,side-by-side,s01,incorrect,yes,7.84,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,1,side-by-side,s03,correct,yes,15.32,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,1,side-by-side,s07,correct,yes,36.5,yes,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s09,correct,yes,9.05,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s12,incorrect,yes,10.68,yes,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s16,incorrect,yes,15.9,yes,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s14,correct,yes,10.92,yes,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s13,incorrect,yes,9.38,yes,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s11,correct,yes,35.39,yes,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s10,incorrect,yes,3.46,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-v8p5pb,code,2,unified,s15,correct,yes,7.97,no,18-24,male,student_cs,3-5,monthly,none,,1,100
+p-rzysga,code,1,side-by-side,s13,incorrect,yes,13.71,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,1,side-by-side,s12,incorrect,yes,15.35,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,1,side-by-side,s09,correct,yes,8.98,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,1,side-by-side,s14,correct,yes,15.33,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,1,side-by-side,s16,incorrect,yes,20.82,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,1,side-by-side,s15,correct,yes,28.6,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,1,side-by-side,s11,correct,yes,58.26,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,1,side-by-side,s10,incorrect,yes,11.96,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s01,incorrect,yes,12.77,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s03,correct,yes,47.66,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s07,correct,yes,15.03,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s06,correct,yes,13.68,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s02,correct,yes,8.33,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s05,incorrect,yes,12.54,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s08,incorrect,yes,21.99,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-rzysga,code,2,unified,s04,incorrect,yes,8.02,no,18-24,male,student_cs,3-5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s15,correct,yes,28.43,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s11,correct,yes,12.45,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s16,incorrect,yes,32.1,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s13,incorrect,yes,19.23,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s10,incorrect,yes,29.77,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s12,incorrect,yes,11.17,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s09,correct,yes,11.45,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,1,unified,s14,correct,yes,21.0,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s02,correct,yes,12.82,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s07,correct,yes,17.54,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s01,incorrect,yes,10.1,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s03,correct,yes,13.07,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s08,incorrect,yes,12.42,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s06,correct,yes,12.5,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s04,incorrect,yes,17.53,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-jxumud,code,2,side-by-side,s05,incorrect,yes,6.83,no,18-24,female,student_cs,>5,rarely,side-by-side,,1,100
+p-z8ccuz,code,1,side-by-side,s04,incorrect,yes,19.67,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,1,side-by-side,s08,incorrect,yes,41.42,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,1,side-by-side,s05,incorrect,yes,11.28,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,1,side-by-side,s07,correct,no,26.65,no,18-24,male,student_cs,>5,weekly,side-by-side,,0,0
+p-z8ccuz,code,1,side-by-side,s02,correct,yes,27.21,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,1,side-by-side,s01,incorrect,yes,14.49,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,1,side-by-side,s03,correct,yes,35.67,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,1,side-by-side,s06,correct,yes,19.21,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,2,unified,s11,correct,yes,5.56,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,2,unified,s09,correct,yes,16.79,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,2,unified,s12,incorrect,yes,17.57,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,2,unified,s16,incorrect,no,11.95,no,18-24,male,student_cs,>5,weekly,side-by-side,,0,0
+p-z8ccuz,code,2,unified,s14,correct,yes,48.72,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,2,unified,s15,correct,yes,7.21,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,2,unified,s13,incorrect,yes,24.47,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-z8ccuz,code,2,unified,s10,incorrect,yes,6.63,no,18-24,male,student_cs,>5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s11,correct,yes,22.4,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s09,correct,yes,10.75,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s14,correct,yes,16.33,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s16,incorrect,yes,14.43,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s12,incorrect,yes,16.93,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s15,correct,yes,17.05,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s13,incorrect,yes,16.58,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,1,side-by-side,s10,incorrect,yes,7.84,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s01,incorrect,yes,7.49,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s03,correct,yes,26.73,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s06,correct,yes,11.82,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s08,incorrect,yes,6.89,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s04,incorrect,yes,7.58,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s02,correct,yes,10.76,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s05,incorrect,yes,6.26,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-649xlu,code,2,unified,s07,correct,yes,30.31,no,18-24,male,student_cs,3-5,weekly,side-by-side,,1,100
+p-kxrqdd,code,1,side-by-side,s04,incorrect,yes,13.77,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,1,side-by-side,s05,incorrect,yes,12.73,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,1,side-by-side,s08,incorrect,yes,16.82,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,1,side-by-side,s03,correct,yes,29.18,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,1,side-by-side,s01,incorrect,yes,16.42,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,1,side-by-side,s06,correct,yes,19.82,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,1,side-by-side,s02,correct,yes,8.17,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,1,side-by-side,s07,correct,yes,26.2,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s12,incorrect,yes,16.61,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s11,correct,yes,17.73,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s14,correct,yes,13.72,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s15,correct,yes,24.78,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s13,incorrect,yes,22.63,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s16,incorrect,yes,11.89,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s10,incorrect,yes,17.06,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-kxrqdd,code,2,unified,s09,correct,yes,15.14,no,25-34,male,student_cs,>5,monthly,none,,1,100
+p-2taqcw,code,1,unified,s08,incorrect,yes,14.69,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,1,unified,s07,correct,yes,31.52,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,1,unified,s01,incorrect,yes,6.13,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,1,unified,s04,incorrect,yes,11.8,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,1,unified,s05,incorrect,no,11.42,no,18-24,male,student_cs,1-3,monthly,unified,,0,0
+p-2taqcw,code,1,unified,s06,correct,yes,3.6,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,1,unified,s03,correct,yes,9.1,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,1,unified,s02,correct,yes,5.39,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,2,side-by-side,s16,incorrect,no,7.58,no,18-24,male,student_cs,1-3,monthly,unified,,0,0
+p-2taqcw,code,2,side-by-side,s13,incorrect,yes,8.6,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,2,side-by-side,s12,incorrect,no,4.62,no,18-24,male,student_cs,1-3,monthly,unified,,0,0
+p-2taqcw,code,2,side-by-side,s09,correct,yes,3.83,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,2,side-by-side,s14,correct,yes,8.7,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,2,side-by-side,s11,correct,yes,1.77,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,2,side-by-side,s15,correct,yes,4.33,no,18-24,male,student_cs,1-3,monthly,unified,,1,100
+p-2taqcw,code,2,side-by-side,s10,incorrect,no,0.97,no,18-24,male,student_cs,1-3,monthly,unified,,0,0
+p-7me9hj,code,1,unified,s12,incorrect,yes,7.54,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,1,unified,s11,correct,yes,7.21,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,1,unified,s09,correct,yes,5.38,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,1,unified,s13,incorrect,yes,6.24,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,1,unified,s10,incorrect,yes,5.6,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,1,unified,s16,incorrect,yes,5.3,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,1,unified,s15,correct,yes,5.25,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,1,unified,s14,correct,yes,7.67,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,2,side-by-side,s06,correct,yes,5.64,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,2,side-by-side,s02,correct,yes,7.15,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,2,side-by-side,s03,correct,yes,5.99,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,2,side-by-side,s07,correct,yes,8.52,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,2,side-by-side,s04,incorrect,yes,5.08,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,2,side-by-side,s01,incorrect,yes,5.7,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-7me9hj,code,2,side-by-side,s08,incorrect,no,4.72,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,0,0
+p-7me9hj,code,2,side-by-side,s05,incorrect,yes,6.73,yes,18-24,female,student_cs,1-3,rarely,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s04,incorrect,yes,145.55,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s07,correct,yes,38.89,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s05,incorrect,yes,20.36,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s02,correct,yes,10.64,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s01,incorrect,yes,10.76,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s06,correct,yes,15.85,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s08,incorrect,yes,44.04,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,1,side-by-side,s03,correct,yes,36.68,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s10,incorrect,yes,25.11,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s13,incorrect,yes,59.95,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s15,correct,yes,28.65,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s14,correct,yes,29.22,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s12,incorrect,yes,54.05,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s11,correct,yes,16.31,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s16,incorrect,yes,36.14,no,50+,female,other,0,never,side-by-side,,1,100
+p-fssdba,text,2,unified,s09,correct,yes,9.57,no,50+,female,other,0,never,side-by-side,,1,100
+p-sa9p6m,text,1,unified,s13,incorrect,no,2.57,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,1,unified,s14,correct,yes,0.73,no,18-24,male,student_other,<1,rarely,unified,,1,100
+p-sa9p6m,text,1,unified,s11,correct,no,0.48,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,1,unified,s16,incorrect,no,0.69,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,1,unified,s10,incorrect,no,0.47,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,1,unified,s12,incorrect,yes,0.85,no,18-24,male,student_other,<1,rarely,unified,,1,100
+p-sa9p6m,text,1,unified,s15,correct,yes,0.5,no,18-24,male,student_other,<1,rarely,unified,,1,100
+p-sa9p6m,text,1,unified,s09,correct,no,0.53,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,2,side-by-side,s03,correct,yes,16.62,no,18-24,male,student_other,<1,rarely,unified,,1,100
+p-sa9p6m,text,2,side-by-side,s04,incorrect,no,6.0,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,2,side-by-side,s06,correct,no,2.71,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,2,side-by-side,s08,incorrect,no,2.8,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,2,side-by-side,s07,correct,no,2.33,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,2,side-by-side,s01,incorrect,yes,1.25,no,18-24,male,student_other,<1,rarely,unified,,1,100
+p-sa9p6m,text,2,side-by-side,s02,correct,no,2.18,no,18-24,male,student_other,<1,rarely,unified,,0,0
+p-sa9p6m,text,2,side-by-side,s05,incorrect,no,2.56,no,18-24,male,student_other,<1,rarely,unified,,0,0

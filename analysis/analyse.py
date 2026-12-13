@@ -51,8 +51,9 @@ for col in text_columns:
 
 #Convert to numbers if they have been read as strings
 data["time_seconds"] = pd.to_numeric(data["time_seconds"], errors="coerce")
-data["programming_years"] = pd.to_numeric(data["programming_years"], errors="coerce")
 data["part"] = pd.to_numeric(data["part"], errors="coerce")
+
+data["programming_years"] = (data["programming_years"].astype("string").str.strip().replace("", pd.NA))
 
 # Is value valid?
 valid_layouts = ["unified", "side-by-side"]
@@ -268,23 +269,23 @@ plt.close()
 
 
 #Personal information of participant
-metadata = (data.sort_values("participant").drop_duplicates("participant"))
-background_columns = ["track","age","gender","occupation","programming_years","diff_experience", "preferred_layout"]
-background_rows = []
-
-
+metadata = (analysis_data.sort_values("participant").drop_duplicates("participant"))
+background_columns = ["age","gender","occupation","programming_years","diff_experience", "preferred_layout"]
 background_rows = []
 
 for column in background_columns:
-    if column == "track":
-        continue
-    counts = (metadata.groupby(["track", column], dropna=False).size().reset_index(name="count"))
-    counts["percentage"] = (counts["count"] / counts.groupby("track")["count"].transform("sum") * 100)
-    counts.insert(0, "characteristic", column)
+    values = (metadata[column].astype("string").str.strip().fillna("Not provided").replace("", "Not provided"))
+    counts = (pd.DataFrame({"track": metadata["track"].values, "value": values.values}).groupby(["track", "value"], dropna=False).size().reset_index(name="count"))
+    counts["characteristic"] = column
+    counts["percentage"] = (counts["count"]/ counts.groupby("track")["count"].transform("sum") * 100)
     background_rows.append(counts)
+background = pd.concat(background_rows, ignore_index=True)
+background = background[["characteristic", "track", "value", "count", "percentage"]]
 
-background = pd.concat(background_rows,ignore_index=True)
 background.to_csv(RESULTS_DIR / "participant_background.csv",index=False)
+
+print("\nPROGRAMMING EXPERIENCE SUMMARY:")
+print(background[background["characteristic"] == "programming_years"].to_string(index=False))
 
 # Save comments
 comments = metadata[metadata["comments"].notna() & (metadata["comments"].str.strip() != "")][["participant", "track", "comments"]]
@@ -293,11 +294,9 @@ comments.to_csv(RESULTS_DIR / "participant_comments.csv",index=False)
 tab_switches = (analysis_data.groupby(["track", "layout", "switched_tab"]).size().reset_index(name="responses"))
 tab_switches.to_csv(RESULTS_DIR / "tab_switches.csv",index=False)
 
-
 task_balance = (analysis_data.groupby(["track", "layout", "task", "modification"]).size().reset_index(name="count"))
 task_balance["percentage"] = (task_balance["count"] / task_balance.groupby(["track", "layout"])["count"].transform("sum") * 100)
 task_balance.to_csv(RESULTS_DIR / "task_balance.csv", index=False)
-
 
 #find first layout(side-by-side) of each participant
 first_layout = (analysis_data[analysis_data["part"] == 1].groupby("participant").agg(track=("track", "first"),first_layout=("layout", "first"),layouts_in_first_part=("layout", "nunique")).reset_index())
@@ -308,7 +307,6 @@ if not (first_layout["layouts_in_first_part"] == 1).all():
 counterbalancing = (first_layout.groupby(["track", "first_layout"]).size().reset_index(name="participants"))
 counterbalancing["percentage"] = (counterbalancing["participants"] / counterbalancing.groupby("track")["participants"].transform("sum") * 100)
 counterbalancing.to_csv(RESULTS_DIR / "counterbalancing.csv",index=False)
-
 
 print("\nANALYSIS FINISHED SUCCESSFULLY.")
 print("\nRESULTS SAVED IN:")
