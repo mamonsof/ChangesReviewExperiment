@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
-from scipy.stats import wilcoxon
+from scipy.stats import wilcoxon, mannwhitneyu
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -220,6 +220,43 @@ tests.to_csv(RESULTS_DIR / "statistical_tests.csv",index=False)
 
 print("\nSTATISTICAL TESTS:")
 print(tests.round(4))
+
+
+# H3: Compare the layout effect between code and text tracks
+
+def compare_track_differences(df, value_column, measurement):
+    pivot = df.pivot(index="participant", columns="layout", values=value_column)
+    pivot = pivot[LAYOUTS].dropna()
+    differences = pivot["unified"] - pivot["side-by-side"]
+    participant_tracks = (df[["participant", "track"]].drop_duplicates(subset=["participant"]).set_index("participant"))
+    comparison = pd.DataFrame({"difference": differences}).join(participant_tracks)
+    code_differences = comparison.loc[comparison["track"] == "code", "difference"]
+    text_differences = comparison.loc[comparison["track"] == "text", "difference"]
+    statistic, p_value = mannwhitneyu(code_differences, text_differences, alternative="two-sided")
+
+    return {
+        "measurement": measurement,
+        "code_participants": len(code_differences),
+        "text_participants": len(text_differences),
+        "code_mean_difference": code_differences.mean(),
+        "text_mean_difference": text_differences.mean(),
+        "mann_whitney_statistic": statistic,
+        "p_value": p_value
+    }
+
+interaction_results = []
+for df, column, measurement in [(accuracy, "accuracy", "accuracy"), (response_times, "median_time", "response_time")]:
+
+    result = compare_track_differences(df, column, measurement)
+    interaction_results.append(result)
+
+interaction_tests = pd.DataFrame(interaction_results)
+
+interaction_tests.to_csv(RESULTS_DIR / "interaction_tests.csv", index=False)
+
+print("\nH3: COMPARISON OF LAYOUT DIFFERENCES BETWEEN TRACKS:")
+print(interaction_tests.round(4).to_string(index=False))
+
 
 #Graph 1: accuracy by layout
 plt.figure(figsize=(8, 5))
