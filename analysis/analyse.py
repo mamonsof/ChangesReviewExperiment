@@ -3,6 +3,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.stats import wilcoxon, mannwhitneyu
+from scipy.stats import t as t_distribution
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -163,14 +164,16 @@ print("\nDESCRIPTIVE STATISTICS:")
 print(summary.round(2))
 
 
-def bootstrap_ci(differences, repetitions=10000):
-    rng = np.random.default_rng(42)
-    differences = np.asarray(differences)
-    estimates = []
-    for _ in range(repetitions):
-        sample = rng.choice(differences,size=len(differences),replace=True)
-        estimates.append(np.mean(sample))
-    return (np.percentile(estimates, 2.5),np.percentile(estimates, 97.5))
+def confidence_interval_95(differences):
+    # 95% confidence interval of the mean difference, as in Lecture 7: mean +/- critical value * s / sqrt(N).
+    # The critical value comes from Student's t-distribution with N - 1 degrees of freedom instead of the
+    # z-table, because the samples are small (13 or 26 participants) and the population SD is unknown (Lecture 9).
+    differences = np.asarray(differences, dtype=float)
+    n = len(differences)
+    mean = differences.mean()
+    standard_error = differences.std(ddof=1) / np.sqrt(n)
+    critical_value = t_distribution.ppf(0.975, df=n - 1)
+    return (mean - critical_value * standard_error, mean + critical_value * standard_error)
 
 
 def compare_layouts(df,value_column,measurement,track_name):
@@ -184,8 +187,12 @@ def compare_layouts(df,value_column,measurement,track_name):
         return None
 
     differences = (pivot["unified"] - pivot["side-by-side"]).to_numpy()
-    statistic, p_value = wilcoxon(pivot["unified"],pivot["side-by-side"],alternative="two-sided")
-    ci_low, ci_high = bootstrap_ci(differences)
+    # The test method is set explicitly so that the p-values do not depend on the SciPy version:
+    # exact p-value when no participant has a difference of 0, normal approximation otherwise
+    # (an exact p-value is not defined when zero differences are dropped). This is what SciPy 1.13 does by default.
+    method = "approx" if (differences == 0).any() else "exact"
+    statistic, p_value = wilcoxon(pivot["unified"],pivot["side-by-side"],alternative="two-sided",method=method)
+    ci_low, ci_high = confidence_interval_95(differences)
     
     return {
         "measurement": measurement,
@@ -258,50 +265,44 @@ print("\nH3: COMPARISON OF LAYOUT DIFFERENCES BETWEEN TRACKS:")
 print(interaction_tests.round(4).to_string(index=False))
 
 
-#Graph 1: accuracy by layout
-plt.figure(figsize=(8, 5))
-accuracy.boxplot(column="accuracy",by="layout")
-plt.suptitle("")
-plt.title("Accuracy by Diff Layout")
-plt.xlabel("Layout")
-plt.ylabel("Accuracy (%)")
+# Figures: participant-level values by track and layout (box plots + one dot per participant),
+# and the distribution of all individual correct response times.
+COLORS = {"unified": "#2a78d6", "side-by-side": "#eb6834"}
+GROUPS = [("code", "unified"), ("code", "side-by-side"), ("text", "unified"), ("text", "side-by-side")]
+LABELS = ["Code\nunified", "Code\nside-by-side", "Text\nunified", "Text\nside-by-side"]
+
+def track_layout_boxplot(ax, df, column, ylabel, title):
+    values = [df[(df["track"] == t) & (df["layout"] == l)][column].dropna() for t, l in GROUPS]
+    positions = [1, 2, 3.5, 4.5]
+    ax.boxplot(values, positions=positions, widths=0.6, showfliers=False,
+               medianprops={"color": "black", "linewidth": 1.5})
+    rng = np.random.default_rng(1)
+    for v, pos, (t, l) in zip(values, positions, GROUPS):
+        ax.scatter(pos + rng.uniform(-0.15, 0.15, len(v)), v, s=16, color=COLORS[l], alpha=0.8, zorder=3)
+    ax.set_xticks(positions)
+    ax.set_xticklabels(LABELS)
+    ax.set_ylabel(ylabel)
+    ax.set_title(title, loc="left", fontsize=10)
+    ax.grid(axis="y", alpha=0.3)
+
+fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
+track_layout_boxplot(axes[0], accuracy, "accuracy", "Accuracy (%)", "(a) Accuracy")
+track_layout_boxplot(axes[1], response_times, "median_time", "Median correct response time (s)", "(b) Response time")
 plt.tight_layout()
-plt.savefig(FIGURES_DIR / "fig01_accuracy_by_layout.png",dpi=300)
+plt.savefig(FIGURES_DIR / "fig01_accuracy_and_time_by_track_layout.png", dpi=300)
 plt.close()
 
-#Graph 2:response time by layput
-plt.figure(figsize=(8, 5))
-response_times.boxplot(column="median_time", by="layout")
-plt.suptitle("")
-plt.title("Correct Response Time by Diff Layout")
-plt.xlabel("Layout")
-plt.ylabel("Median response time (seconds)")
-plt.tight_layout()
-plt.savefig(FIGURES_DIR / "fig02_response_time_by_layout.png", dpi=300)
-plt.close()
-
-#Graph 3: accuracy by track and layout
-plt.figure(figsize=(8, 5))
-accuracy.boxplot(column="accuracy",by=["track", "layout"])
-plt.suptitle("")
-plt.title("Accuracy by Track and Diff Layout")
-plt.xlabel("Track and layout")
-plt.ylabel("Accuracy (%)")
-plt.tight_layout()
-plt.savefig(FIGURES_DIR / "fig03_accuracy_by_track.png",dpi=300)
-plt.close()
-
-#Graph 4: distribution of correct response times
-plt.figure(figsize=(8, 5))
+# Distribution of individual correct response times (shows the right skew that motivates medians)
+plt.figure(figsize=(6, 2.8))
+bins = np.arange(0, correct_responses["time_seconds"].max() + 10, 10)
 for layout in LAYOUTS:
     values = correct_responses.loc[correct_responses["layout"] == layout, "time_seconds"]
-    plt.hist(values,bins=10,alpha=0.5,label=layout)
-plt.title("Distribution of Correct Response Times")
-plt.xlabel("Response time (seconds)")
+    plt.hist(values, bins=bins, alpha=0.55, label=layout, color=COLORS[layout])
+plt.xlabel("Response time of a correct answer (s)")
 plt.ylabel("Number of responses")
 plt.legend()
 plt.tight_layout()
-plt.savefig(FIGURES_DIR / "fig04_response_time_distribution.png",dpi=300)
+plt.savefig(FIGURES_DIR / "fig02_response_time_distribution.png", dpi=300)
 plt.close()
 
 
@@ -344,6 +345,35 @@ if not (first_layout["layouts_in_first_part"] == 1).all():
 counterbalancing = (first_layout.groupby(["track", "first_layout"]).size().reset_index(name="participants"))
 counterbalancing["percentage"] = (counterbalancing["participants"] / counterbalancing.groupby("track")["participants"].transform("sum") * 100)
 counterbalancing.to_csv(RESULTS_DIR / "counterbalancing.csv",index=False)
+
+# Sensitivity analysis: participants whose median response time is below 2 s cannot have read the change
+# request and the diff (the shortest task has at least 30 words); the main tests are repeated without them.
+FAST_THRESHOLD_SECONDS = 2
+participant_median = analysis_data.groupby("participant")["time_seconds"].median()
+fast_ids = participant_median[participant_median < FAST_THRESHOLD_SECONDS].index.tolist()
+print("\nPARTICIPANTS WITH MEDIAN RESPONSE TIME BELOW", FAST_THRESHOLD_SECONDS, "s:", fast_ids)
+
+sensitivity_results = []
+accuracy_kept = accuracy[~accuracy["participant"].isin(fast_ids)]
+times_kept = response_times[~response_times["participant"].isin(fast_ids)]
+for track_name in ["all", "code", "text"]:
+    for df, column, measurement in [(accuracy_kept, "accuracy", "accuracy"), (times_kept, "median_time", "response_time")]:
+        group = df if track_name == "all" else df[df["track"] == track_name]
+        result = compare_layouts(group, column, measurement, track_name)
+        if result is not None:
+            means = group.groupby("layout")[column].mean()
+            result["mean_unified"] = means.get("unified")
+            result["mean_side_by_side"] = means.get("side-by-side")
+            sensitivity_results.append(result)
+for df, column, measurement in [(accuracy_kept, "accuracy", "accuracy"), (times_kept, "median_time", "response_time")]:
+    result = compare_track_differences(df, column, measurement)
+    result["track"] = "H3 code vs text"
+    sensitivity_results.append(result)
+sensitivity = pd.DataFrame(sensitivity_results)
+sensitivity["excluded_participants"] = ", ".join(fast_ids)
+sensitivity.to_csv(RESULTS_DIR / "sensitivity_tests.csv", index=False)
+print("\nSENSITIVITY ANALYSIS (WITHOUT FAST PARTICIPANTS):")
+print(sensitivity.round(3).to_string(index=False))
 
 print("\nANALYSIS FINISHED SUCCESSFULLY.")
 print("\nRESULTS SAVED IN:")

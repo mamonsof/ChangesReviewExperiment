@@ -75,6 +75,13 @@ Install these required libraries using command:
 ```bash
 python3 -m pip install pandas numpy matplotlib scipy
 ```
+
+The results in the report were produced with Python 3.9.6, pandas 2.3.3, SciPy 1.13.1 and Matplotlib 3.9.4.
+
+```bash
+# (optional) exact versions:
+python3 -m pip install pandas==2.3.3 scipy==1.13.1 matplotlib==3.9.4
+```
 ### Running the analysis
 From the root directory of the project run command:
 
@@ -90,10 +97,12 @@ and the script will automatically read all the CSV files of the participants fro
 4. Calculate participant-level accuracy for each track and diff layout.
 5. Calculate the median response time for tasks that are answered correctly for each participant, track, and layout.
 6. Computes descriptive statistics: minimum, first quartile Q1, median, third quartile Q3, maximum, mean, and standard deviation.
-7. Compares layouts (unified and side-by-side) using paired Wilcoxon signed-rank tests
-8. Calculates 95% bootstrap confidence intervals for the mean paired differences
-9. Generates figures that show accuracy and response-time distributions
-10. Summarizes characteristics of participants, task distribution, counterbalancing, and tab switching.
+7. Compares layouts (unified and side-by-side) using paired Wilcoxon signed-rank tests (exact p-value when no participant has a difference of 0, normal approximation otherwise; set explicitly so that results do not depend on the SciPy version)
+8. Calculates 95% confidence intervals for the mean paired differences (mean ± t · s/√N, Student's t-distribution)
+9. Compares the layout differences between the code and text tracks (H3) using Mann-Whitney U tests
+10. Generates figures that show accuracy and response times by track and layout, and the distribution of response times
+11. Summarizes characteristics of participants, task distribution, counterbalancing, and tab switching.
+12. Sensitivity analysis: repeats all tests without participants whose median response time is below 2 s
 
 ### Generated Files
 
@@ -106,7 +115,9 @@ The script saves in `analysis/results/` these CSV files:
 | `participant_accuracy.csv` | Accuracy for each participant, track, and layout |
 | `participant_response_times.csv` | Median correct response time for each participant, track, and layout |
 | `summary_statistics.csv` | Descriptive statistics for accuracy and response time |
-| `statistical_tests.csv` | Wilcoxon test results and 95% bootstrap confidence intervals |
+| `statistical_tests.csv` | Wilcoxon test results and 95% confidence intervals of the mean differences |
+| `interaction_tests.csv` | Mann-Whitney U tests comparing the layout effect between tracks (H3) |
+| `sensitivity_tests.csv` | All tests repeated without participants with a median response time below 2 s |
 | `participant_background.csv` | Participant demographic and experience information |
 | `participant_comments.csv` | Comments provided by participants |
 | `tab_switches.csv` | Tab-switching information |
@@ -114,10 +125,8 @@ The script saves in `analysis/results/` these CSV files:
 | `counterbalancing.csv` | Distribution of the first diff layout encountered by participants |
 
 The `analysis/results/figures/` directory contains the following:
-- `fig01_accuracy_by_layout.png`
-- `fig02_response_time_by_layout.png`
-- `fig03_accuracy_by_track.png`
-- `fig04_response_time_distribution.png`
+- `fig01_accuracy_and_time_by_track_layout.png` (Figure 2 in the report)
+- `fig02_response_time_distribution.png` (Figure 3 in the report)
 
 ## Measurement Procedure
 - Response time is measured using `performance.now()`.
